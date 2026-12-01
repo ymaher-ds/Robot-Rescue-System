@@ -4,7 +4,7 @@ public class Task {
     private String location;
     private int priority;
 
-    public Task(String description, String location, int priority){
+    public Task(String description, String location, int priority) {
 
         this.description = description;
         this.location = location;

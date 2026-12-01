@@ -42,7 +42,7 @@ public class Robot {
         this.battery = Math.min(MAX_BATTERY, this.battery + amount);
     }
 
-    public String toString(){
+    public String toString() {
         String state = "Robot: " + this.name + ", " + this.location + ", " + this.battery;
         return state;
     }
