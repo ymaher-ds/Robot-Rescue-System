@@ -1,0 +1,15 @@
+# Compiled Java files
+*.class
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+
+# Build directories
+target/
+build/
+out/
+
+# OS files
+.DS_Store
