@@ -48,6 +48,7 @@ public class RobotRescueSystem implements iRobotRescue {
             this.tasks = tmpQueue;
         }
     }
+
     //TODO: Handle this efficiently for quicker search
     @Override
     public void rechargeRobot(String robotName, int energy) {

@@ -37,17 +37,15 @@ public class PriorityQueue {
         // add your code here
         PriorityPair p = (PriorityPair) data.getLast();
         this.data.removeLast();
-        return p.element ;
+        return p.element;
     }
 
     public Object top() {
         // add your code here
         if (data.size() != 0) {
-            PriorityPair p = (PriorityPair) data.getLast();
-            return p.element;
-        } else {
-            return null;
+            return ((PriorityPair) data.getLast()).element;
         }
+        return null;
     }
 
     public int size() {

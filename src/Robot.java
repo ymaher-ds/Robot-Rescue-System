@@ -43,7 +43,7 @@ public class Robot {
 
     //TODO: this needs adjustment for edge cases clamping values to 0 and 100.
     public void adjustBattery(int amount) {
-        if (this.battery + amount > MAX_BATTERY){
+        if (this.battery + amount > MAX_BATTERY) {
             this.battery = MAX_BATTERY;
         } else {
             this.battery = this.battery + amount;
