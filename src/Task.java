@@ -27,6 +27,6 @@ public class Task {
     @Override
     public String toString() {
         String taskState = "Task: " + this.description + ", " + this.location + ", " + this.priority;
-        return super.toString();
+        return taskState;
     }
 }

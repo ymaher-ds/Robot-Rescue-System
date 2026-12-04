@@ -15,9 +15,13 @@ public class Robot {
         this.name = name;
         this.location = loc;
 
-        if (battery > 100) {
-            this.battery = 100;
-        } else this.battery = Math.max(battery, 0);
+        if (battery > MAX_BATTERY) {
+            this.battery = MAX_BATTERY;
+        } else if (battery < MIN_BATTERY) {
+            this.battery = MIN_BATTERY;
+        } else {
+            this.battery = battery;
+        }
     }
 
     // Getters
@@ -39,7 +43,11 @@ public class Robot {
 
     //TODO: this needs adjustment for edge cases clamping values to 0 and 100.
     public void adjustBattery(int amount) {
-        this.battery = Math.min(MAX_BATTERY, this.battery + amount);
+        if (this.battery + amount > MAX_BATTERY){
+            this.battery = MAX_BATTERY;
+        } else {
+            this.battery = this.battery + amount;
+        }
     }
 
     public String toString() {

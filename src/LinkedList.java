@@ -50,14 +50,18 @@ public class LinkedList {
     }
 
     public void removeLast() {
-        ListElement d = head;
-        int n = this.size() - 2;
-        while (n > 0) {
-            d = d.rest();
-            n--;
+        if (head == null) return;              // nothing to remove
+        if (head.rest() == null) {             // single element: must clear head
+            head = null;
+            count--;
+            return;
         }
-        d.setRest(null); // removing last is simply making the elements before it point to null
-        this.count--;
+        ListElement d = head;
+        while (d.rest().rest() != null) {      // stop on the SECOND-to-last node
+            d = d.rest();
+        }
+        d.setRest(null);
+        count--;
 
     }
 

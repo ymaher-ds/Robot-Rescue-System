@@ -36,7 +36,7 @@ public class Main {
         System.out.println(system);
 
         System.out.println("\n=== 5. Pending Tasks (Highest Priority First) ===");
-        //system.printPendingTasks();
+        system.printPendingTasks();
 
         System.out.println("\n=== 6. Recharging Robots & Capping at 100 ===");
         system.rechargeRobot("R3", 30); // 0 -> 30
